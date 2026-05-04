@@ -67,10 +67,6 @@ During execution, the program uses the webcam to capture video frames, applies t
 - `ISL_classifier.ipynb`: The notebook is used to create a classifier model to classify the hand gestures.
 - `model.h5`: This is the classifier model.
 
-### Examples
-![example image 1](images/example1.png)
-![example image 2](images/example2.png)
-
 ### Future Improvements
 
 The following improvements can be made to the project:
